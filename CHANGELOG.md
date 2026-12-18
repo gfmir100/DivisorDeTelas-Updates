@@ -1,5 +1,22 @@
 # Histórico de versões — Divisor de Telas
 
+## 1.7.0 — 18/12/2026
+
+### Novidades
+
+- **Atualização automática dentro do app:** o botão principal do diálogo agora é **Atualizar agora** (ou **Reiniciar e atualizar** quando a atualização já foi baixada). O app baixa o executável da Release pública do GitHub com barra de progresso, verifica formato PE, hash SHA-256 e versão do arquivo, substitui o próprio EXE automaticamente e reabre já atualizado — sem navegador e sem cópia manual.
+- **Download em segundo plano:** na verificação automática de início (1x a cada 24 h), se houver versão nova o app baixa e valida silenciosamente e avisa no status e no ícone de download.
+- **Processo auxiliar embutido (`--apply-update`):** o próprio EXE baixado espera o app antigo fechar, troca o arquivo em uso e reabre a nova versão. Se a pasta não permitir substituir o executável, o app atual é mantido e uma mensagem informa onde a nova versão foi baixada; **Página da release** continua disponível como alternativa.
+- Limpeza automática dos arquivos temporários em `%LOCALAPPDATA%\DivisorDeTelas\update`; privacidade mantida (só API/asset públicos do GitHub, sem token e sem telemetria).
+
+### Como atualizar
+
+1. Baixe o `DivisorDeTelas.exe` (ou `DivisorDeTelas-v1.7.0.zip`).
+2. Feche o app antigo e substitua o executável.
+3. Abra o app e use o **ícone de download** na barra lateral ou **Verificar atualizações** na bandeja; nas próximas versões, a atualização será baixada e instalada automaticamente pelo próprio programa.
+
+---
+
 ## 1.6.0 — 18/12/2026
 
 ### Novidades

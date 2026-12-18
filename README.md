@@ -14,7 +14,7 @@ Este é o repositório **público de atualizações**: aqui ficam as Releases co
 2. Salve em uma pasta de sua preferência e execute. É portátil: não precisa instalar.
 3. Requisitos: **Windows 10/11 (64 bits)**.
 
-> Feche o app antes de substituir o EXE por uma versão nova.
+> Nas próximas versões, o próprio app baixa, valida e instala a atualização automaticamente, sem precisar substituir o arquivo manualmente.
 
 ---
 
@@ -34,15 +34,16 @@ Este é o repositório **público de atualizações**: aqui ficam as Releases co
 - **Vários monitores e DPI:** encaixe por monitor, overlay em camadas por pixel.
 - **Bandeja:** fechar a janela esconde para a bandeja; menu com Abrir editor, Verificar atualizações, Encaixe ativo e Sair.
 - **Atalho do editor:** `Win+Shift+D` (outras opções configuráveis no rodapé).
-- **Sem telemetria:** funciona offline; a única conexão opcional é a verificação de atualizações neste repositório público.
+- **Sem telemetria:** funciona offline; a única conexão opcional é a verificação e o download de atualizações deste repositório público.
 
 ---
 
 ## Atualizações
 
-- **Manual:** clique no **ícone de download** na barra lateral ou use **Verificar atualizações** no menu da bandeja.
-- **Automática:** ao iniciar, no máximo 1 vez a cada 24 h. Se houver versão nova, o ícone de download mostra uma bolha laranja e o status avisa.
-- O app consulta a última Release neste repositório público pela API do GitHub, mostra as notas da versão e abre o download da nova versão no navegador.
+- **Manual:** clique no **ícone de download** na barra lateral ou use **Verificar atualizações** no menu da bandeja. O diálogo mostra as notas da versão e o botão **Atualizar agora** (ou **Reiniciar e atualizar** se a atualização já foi baixada).
+- **Automática:** ao iniciar, no máximo 1 vez a cada 24 h, o app consulta a última Release, baixa e valida o novo executável em segundo plano e avisa no status e no ícone de download.
+- **Instalação automática:** ao confirmar, o app baixa o executável deste repositório público com barra de progresso, verifica formato PE, hash SHA-256 e versão, substitui o próprio EXE e reabre já atualizado — sem abrir o navegador nem copiar arquivos manualmente. A **Página da release** continua disponível como alternativa.
+- O app consulta a última Release pela API pública do GitHub e baixa apenas o asset deste repositório público, sem token e sem enviar dados pessoais.
 - Para desligar a verificação automática: `"CheckUpdatesOnStartup": false` em `%LOCALAPPDATA%\DivisorDeTelas\settings.json`.
 
 ---
