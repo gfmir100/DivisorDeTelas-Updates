@@ -1,5 +1,24 @@
 # Histórico de versões — Divisor de Telas
 
+## 1.6.0 — 18/12/2026
+
+### Novidades
+
+- **Apagar divisão segurando na linha:** clique/segure em uma linha divisória no editor translúcido e pressione **Delete** (ou Backspace) para remover a divisão e unir as duas zonas vizinhas; a linha selecionada fica destacada em âmbar.
+- **Opção Sobreposição no rodapé (cartão Comportamento):**
+  - **Inativa:** ao arrastar uma linha divisória ou uma alça, a zona vizinha acompanha a divisão sem sobrepor nem deixar buracos; mover e criar zonas respeita os espaços livres.
+  - **Ativa:** linhas, alças e zonas se movem/redimensionam livremente e podem se sobrepor; **Sobrepor**/`Ctrl+D` ficam disponíveis.
+- **Encaixe perfeito nas divisões:** o encaixe por arrasto e por Win+Setas compensa as bordas invisíveis do DWM do Windows 10/11, deixando a janela visível exatamente dentro da zona.
+- No layout Personalizado, o botão **Adicionar** divide a zona selecionada ao meio quando não há espaço livre e a sobreposição está inativa.
+
+### Como atualizar
+
+1. Baixe o `DivisorDeTelas.exe` (ou `DivisorDeTelas-v1.6.0.zip`).
+2. Feche o app antigo e substitua o executável.
+3. Abra o app e use o **ícone de download** na barra lateral ou **Verificar atualizações** na bandeja.
+
+---
+
 ## 1.5.0 — 18/12/2026
 
 ### Novidades
