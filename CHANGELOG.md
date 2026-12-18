@@ -1,5 +1,23 @@
 # Histórico de versões — Divisor de Telas
 
+## 1.8.0 — 18/12/2026
+
+### Novidades
+
+- **Atualização 100% automática pelo próprio app:** ao detectar uma versão nova, o app baixa internamente do GitHub, valida o arquivo, substitui o próprio executável e **reinicia sozinho** — sem navegador, sem site e sem download externo. A opção **Instalar atualizações automaticamente** no rodapé (padrão: ligada; `AutoInstallUpdates` no `settings.json`) permite desligar e confirmar manualmente pelo diálogo interno.
+- **Diálogo de atualização sem navegador:** removido o botão de abrir a página da release; **Atualizar agora** / **Reiniciar e atualizar** baixam, verificam e instalam tudo dentro do programa.
+- **Barra lateral renovada:** ações rotuladas **Novo** (cria layout diretamente), **Ajustar** (abre o editor no monitor), **Testar** (mostra as zonas do monitor selecionado em tela cheia por alguns segundos), **Sobre** e **Atualizar** (com bolha quando há versão nova).
+- **Editor no monitor adaptado à resolução e ao DPI:** janela em camadas fixada no retângulo físico exato do monitor, ignorando o redimensionamento automático de DPI do WinForms e relendo o retângulo/DPI atuais ao abrir; barra de ferramentas, fontes, botões, alças e tolerâncias de clique escalam conforme o DPI e a resolução (1366×768, 1440p, 4K, escalas diferentes). Divisões e cliques ficam 1:1 com a tela.
+- **Janela principal responsiva:** abre centralizada no monitor atual e se adapta à área útil, sem cortar cartões em telas menores ou com escala maior.
+
+### Como atualizar
+
+1. Baixe o `DivisorDeTelas.exe` (ou `DivisorDeTelas-v1.8.0.zip`).
+2. Feche o app antigo e substitua o executável.
+3. Abra o app: a partir desta versão, as próximas atualizações são baixadas, instaladas e aplicadas automaticamente pelo próprio programa.
+
+---
+
 ## 1.7.0 — 18/12/2026
 
 ### Novidades
