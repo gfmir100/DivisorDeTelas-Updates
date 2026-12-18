@@ -1,6 +1,6 @@
 # Divisor de Telas
 
-Clone leve e **offline** do FancyZones (PowerToys) para Windows: organize suas janelas em zonas fixas na tela.
+Clone leve e **offline** do FancyZones para Windows: organize suas janelas em zonas fixas na tela.
 
 **[⬇ Baixar a versão mais recente](https://github.com/gfmir100/DivisorDeTelas-Updates/releases/latest)**
 
