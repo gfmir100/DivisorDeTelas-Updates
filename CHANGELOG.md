@@ -1,0 +1,45 @@
+# Histórico de versões — Divisor de Telas
+
+## 1.5.0 — 18/12/2026
+
+### Novidades
+
+- **Atualizações pelo GitHub:** verificação de versão no repositório público `DivisorDeTelas-Updates` pela API pública, sem token.
+- Ícone de download na barra lateral e item **Verificar atualizações** no menu da bandeja, com notas da versão e botões **Baixar atualização** / **Página da release**.
+- Verificação automática silenciosa ao iniciar (máximo 1 vez a cada 24 h), com bolha laranja no ícone quando há versão nova.
+- Código-fonte no repositório privado `gfmir100/DivisorDeTelas`; atualizações públicas neste repositório.
+
+### Design e recursos
+
+- Visual lilás/azul com fonte Montserrat, barra lateral roxa em gradiente, cartões arredondados, botões em pílula e prévia em gradiente azul.
+- Zonas sobrepostas no layout Personalizado (**Sobrepor** / `Ctrl+D`) e seletor de algoritmo de sobreposição.
+- Editor translúcido no monitor com cortes horizontais/verticais, ajuste de linhas e tamanhos (px e %) em tempo real.
+
+### Como atualizar
+
+1. Baixe o `DivisorDeTelas.exe`.
+2. Feche o app antigo e substitua o executável.
+3. Abra o app e use o **ícone de download** na barra lateral ou **Verificar atualizações** na bandeja.
+
+---
+
+## 1.4.0 — 18/12/2026
+
+- Novo design baseado em referência lilás/azul (Montserrat, barra lateral, cartões arredondados, pílulas).
+- Zonas sobrepostas com botão **Sobrepor** / `Ctrl+D` e 4 algoritmos de escolha de zona sobreposta.
+
+## 1.3.0 — 18/12/2026
+
+- Tamanho de cada zona (px e %) em tempo real no editor translúcido no monitor.
+
+## 1.2.0 — 18/12/2026
+
+- Cortes horizontais e verticais no editor translúcido.
+
+## 1.1.0 — 18/12/2026
+
+- Editor translúcido direto no monitor para ajustar divisórias e editar zonas.
+
+## 1.0.0 — 18/12/2026
+
+- Primeira versão: encaixe por arrasto, Win+Setas, editor de layouts, bandeja e layouts em `settings.json`.
