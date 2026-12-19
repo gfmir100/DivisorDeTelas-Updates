@@ -20,8 +20,8 @@ Este é o repositório **público de atualizações**: aqui ficam as Releases co
 
 ## Principais funções
 
-- **Encaixe por arrasto:** arraste uma janela e solte sobre uma zona; o overlay translúcido mostra as zonas e os números. A janela é alinhada exatamente à divisão, compensando as bordas invisíveis do Windows.
-- **Win+Setas:** move a janela ativa entre zonas (e para o monitor vizinho quando não há mais zona naquela direção).
+- **Encaixe por arrasto com Shift:** segure **Shift** ao arrastar uma janela para aparecer o overlay translúcido com as zonas e números; solte sobre uma zona para encaixar exatamente nela. Sem Shift a janela não é encaixada e fica onde foi solta; a opção **Encaixar arrastando somente com Shift** (padrão: ligada) controla esse comportamento. A janela é alinhada exatamente à divisão, compensando as bordas invisíveis do Windows.
+- **Win+Setas:** encaixa a janela ativa nas zonas (e atravessa para o monitor vizinho quando não há mais zona naquela direção), independentemente de Shift.
 - **Editor de layouts** com visual moderno lilás/azul: Colunas, Linhas, Grade, Grade com prioridade, Foco, Em branco e Personalizado.
 - **Ajustar divisões direto no monitor** (editor translúcido adaptado à resolução e ao DPI do monitor, com divisões e cliques 1:1 com a tela):
   - arraste linhas divisórias para ajustar as zonas vizinhas;

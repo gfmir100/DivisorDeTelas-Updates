@@ -1,5 +1,23 @@
 # Histórico de versões — Divisor de Telas
 
+## 1.9.0 — 18/12/2026
+
+### Novidades
+
+- **Arrastar janela não força mais o encaixe:** por padrão, o encaixe por arrasto só aparece e atua enquanto **Shift** estiver pressionado durante o arrasto até uma zona; soltar sem Shift mantém a janela onde foi solta.
+- **Win+Setas continua encaixando normalmente**, independentemente de Shift.
+- O overlay de zonas só aparece durante o arrasto quando Shift está pressionado (padrão).
+- A opção do rodapé virou **Encaixar arrastando somente com Shift** (com dica); desmarcá-la restaura o comportamento de encaixar em qualquer arrasto.
+- **Migração automática:** configurações antigas (versão 1) passam a ter `ShiftDrag: true` uma única vez; depois a escolha manual é preservada (`Version: 2` no `settings.json`).
+
+### Como atualizar
+
+1. Baixe o `DivisorDeTelas.exe` (ou `DivisorDeTelas-v1.9.0.zip`).
+2. Feche o app antigo e substitua o executável.
+3. Abra o app; nas próximas versões a atualização será baixada, instalada e aplicada automaticamente pelo próprio programa.
+
+---
+
 ## 1.8.0 — 18/12/2026
 
 ### Novidades
